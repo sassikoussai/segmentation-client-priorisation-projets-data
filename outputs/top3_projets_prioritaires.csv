@@ -1,0 +1,4 @@
+rang,id_cas_usage,intitule,segment_cible,valeur_metier_1_5,faisabilite_technique_1_5,score_composite,justification_synthese
+1,CU-01,Scoring risque de baisse d'activité / churn light,Champions,5,4,20,Protège ~82% du CA ; features RFM + historique d'achat déjà disponibles
+2,CU-05,Campagne réactivation + modèle de probabilité de réponse,Fidèles haute valeur,5,4,20,Segment à récence élevée ; levier direct sur marge et fidélisation
+3,CU-07,Parcours onboarding (2e achat) avec scoring de propension,Nouveaux / potentiel,4,5,20,Faisabilité maximale ; augmente la base active et réduit la part « un seul achat »

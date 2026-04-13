@@ -1,0 +1,27 @@
+{
+  "lignes_brutes": 1067371,
+  "lignes_apres_nettoyage": 805620,
+  "clients_uniques_nettoyes": 5881,
+  "pct_customer_id_manquant_brut": 22.77,
+  "lignes_annulation_C": 19494,
+  "lignes_prix_negatif_brut": 5,
+  "lignes_quantite_non_positive_brut": 22950,
+  "ca_total_nettoye": 17743429.178000007,
+  "pays_distincts": 41,
+  "top3_pays_ca": [
+    {
+      "Country": "United Kingdom",
+      "ca": 14723147.517
+    },
+    {
+      "Country": "EIRE",
+      "ca": 621631.11
+    },
+    {
+      "Country": "Netherlands",
+      "ca": 554232.34
+    }
+  ],
+  "seuil_quantite_p999": 576.0,
+  "nb_clients_flag_volume_atypique": 135
+}

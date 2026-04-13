@@ -1,0 +1,9 @@
+id_cas_usage,segment_cible,intitule,type_projet,valeur_metier_1_5,faisabilite_technique_1_5,score_composite,commentaire_court
+CU-01,Champions,Scoring risque de baisse d'activité / churn light (sans label explicite),Classification / scoring,5,4,20,Fort enjeu CA ; données transactions suffisantes pour cibles historiques
+CU-02,Champions,Moteur de recommandation produits (cross-sell / panier moyen),Recommandation,4,3,12,Impact moyen ; besoin catalogue + features produit plus riches
+CU-03,Clients actifs,Prédiction prochaine date d'achat + campagne « bon moment »,Régression / série temporelle,4,4,16,Améliore la pression marketing sans sur-solliciter
+CU-04,Clients actifs,Segmentation RFM dynamique + alertes CRM (passage segment à segment),MLOps léger / règles + modèle,3,5,15,Faisable vite ; valeur moyenne si bien industrialisé
+CU-05,Fidèles haute valeur,Campagne réactivation ciblée avec modèle de probabilité de réponse,Classification + A/B test,5,4,20,ROI attendu élevé ; récence élevée = levier direct
+CU-06,Fidèles haute valeur,Détection panier moyen en baisse + offre personnalisée,Détection de tendance / règles,4,4,16,Complémentaire ; moins « ML pur » mais utile
+CU-07,Nouveaux / potentiel,Parcours onboarding (2e achat) avec scoring de propension,Classification,4,5,20,Données simples ; fort levier conversion
+CU-08,Nouveaux / potentiel,Détection clients « un seul achat » à risque d'inactivité précoce,Heuristiques + petit modèle,3,5,15,Rapide à mettre en place ; valeur correcte

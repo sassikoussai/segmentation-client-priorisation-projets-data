@@ -1,0 +1,10 @@
+{
+  "recency_min": 21.0,
+  "recency_max": 759.0,
+  "frequency_min": 1.0,
+  "frequency_max": 398.0,
+  "monetary_min": 0.0,
+  "monetary_max": 608821.65,
+  "logF_q95": 3.091042453358316,
+  "logM_q95": 9.162313316565184
+}
